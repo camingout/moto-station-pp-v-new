@@ -1065,3 +1065,33 @@ img {
 .ms-faq__body p:last-child {
   margin-bottom: 0;
 }
+
+.ms-before-after {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.ms-before-after__item {
+  margin: 0;
+}
+
+.ms-before-after__item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.ms-before-after__item figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 767px) {
+  .ms-before-after {
+    grid-template-columns: 1fr;
+  }
+}
